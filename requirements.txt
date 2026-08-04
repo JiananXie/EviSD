@@ -1,0 +1,39 @@
+# EviSD dependencies (Linux x86_64, Python 3.10, CUDA 12.8).
+
+# --- inference ---
+vllm==0.11.0
+xformers==0.0.32.post1
+
+# --- retrieval server ---
+faiss-gpu==1.7.2
+sentence-transformers==4.1.0
+fastapi==0.115.12
+uvicorn==0.29.0
+pydantic==2.13.4
+
+# --- RL ---
+ray[default]==2.50.0
+
+
+transformers==4.55.2
+datasets==3.6.0
+accelerate==1.2.1
+peft==0.12.0
+gym==0.26.2
+gymnasium==1.0.0
+
+
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==20.0.0
+tensordict==0.10.0
+torchdata==0.11.0
+codetiming==1.4.0
+dill==0.3.6
+hydra-core==1.3.2
+omegaconf==2.3.0
+pylatexenc==2.10
+wandb==0.19.11
+huggingface_hub==0.36.2
+packaging==25.0
+qwen-vl-utils[decord]==0.0.14
