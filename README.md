@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models%20%26%20Data%20Coming%20Soon-FFD21E" alt="Models and data coming soon on Hugging Face">
 </p>
 
----
 
 ## <img src="https://api.iconify.design/fluent-emoji-flat/megaphone.svg" width="28" height="28" align="absmiddle" alt=""> News
 
@@ -87,3 +86,19 @@ Baseline and ablation recipes are also available in `examples/`.
 ## <img src="https://api.iconify.design/fluent-emoji-flat/handshake.svg" width="28" height="28" align="absmiddle" alt=""> Acknowledgements
 
 This project builds on [SDAR](https://github.com/ZJU-REAL/SDAR), [verl-agent](https://github.com/langfengQ/verl-agent), [veRL](https://github.com/volcengine/verl), and [Search-R1](https://github.com/PeterGriffinJin/Search-R1). We thank the authors of these projects for their contributions to the open-source community.
+
+## <img src="https://api.iconify.design/fluent-emoji-flat/bookmark-tabs.svg" width="28" height="28" align="absmiddle" alt=""> Citation
+
+If you find our work helpful, please consider citing:
+
+```bibtex
+@misc{xie2026evisdevidenceconditionedselfdistillationsearchaugmented,
+      title={EviSD: Evidence-Conditioned Self-Distillation for Search-Augmented Agents}, 
+      author={Jianan Xie and Xin Sun and Zhongqi Chen and Xing Zheng and Shu Wu and Bowen Song and Liang Wang},
+      year={2026},
+      eprint={2608.01359},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2608.01359}, 
+}
+```
